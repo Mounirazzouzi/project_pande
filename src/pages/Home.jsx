@@ -6,7 +6,7 @@ function Home() {
   return (
     <div>
      <Hear/>
-     <h1 className="h1 text-center py-[20px]" id="offer">Special Offers</h1>
+     <h1 className="h1 text-center py-[20px]" id="offer">Special Offer As</h1>
      <Offers/>
      <h1 className="h1 text-center py-[20px]" id='about'>About Us </h1>
      <About/>
